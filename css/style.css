@@ -1,366 +1,100 @@
 @charset "utf-8";
 
-/* ----- Global Reset & Base Styles ----- */
-* {
-  margin: 0;
-  padding: 0;
-}
+/* Shared styles for the Japanese and English pages. */
+* { margin: 0; padding: 0; }
+body { width: 100%; font-family: Arial, sans-serif; }
+a:hover { text-decoration: underline; }
+.noline { color: white; text-decoration: none; }
+.bg { color: white; clear: both; }
+.box img { border-radius: 30px; }
 
-body {
-  width: 100%;
-  font-family: arial, sans-serif;
-}
-
-.noline {
-  text-decoration: none;
-  color: white;
-}
-
-.bg {
-  color: white;
-  clear: both;
-}
-
-.box img {
-  border-radius: 30px;
-}
-
-a:hover {
-  text-decoration: underline;
-}
-
-/* ----- Common Tab & Content Area ----- */
-.tab-area {
-  display: flex;
-  justify-content: space-around;
-  background-color: #222e3e;
-  cursor: pointer;
-}
-
-.tab-area .tab {
-  font-size: 14pt;
+/* Header, footer and navigation */
+header, footer { background-image: url("../image/star.jpg"); line-height: 1.5; }
+header { height: 130px; padding-left: 20px; font-size: 15px; }
+footer { padding-left: 10px; font-size: 15px; }
+h1 { font-size: 30px; line-height: 1.5; }
+.language-switch { color: white; text-align: right; font-size: 18px; line-height: 20px; padding-bottom: 7px; }
+.tab-area { display: flex; justify-content: space-around; background-color: #222e3e; }
+.tab {
+  box-sizing: border-box;
   width: 300px;
+  min-width: 0;
   height: 40px;
-  line-height: 40px;
-  font-weight: 700;
-  text-align: center;
-  color: white;
+  border: 0;
   border-right: 1px solid #50637b;
   border-left: 1px solid #222e3e;
+  border-radius: 0;
+  background: transparent;
+  font: 700 14pt/40px Arial, sans-serif;
+  color: white;
+  text-align: center;
+  cursor: pointer;
 }
+.tab.active { background-color: #ccc; color: #222e3e; border: none; }
+.tab:focus-visible { outline: 2px solid #fff; outline-offset: -3px; }
+.tab.active:focus-visible { outline-color: #0f5296; }
 
-.tab-area .tab.active {
-  background-color: #ccc;
-  color: #222e3e;
-  border: none;
-}
+/* Common content layout */
+.content-area { display: flow-root; }
+.content-area .content { display: none; }
+.content-area .content.show { display: block; }
+article { margin: 50px 100px 50px 0; padding-left: 30px; }
+h2 { margin: 30px 0 20px; padding-left: 15px; font-size: 26px; border-left: 4px solid #0f5296; }
+h3 { padding-bottom: 7px; font-size: 22px; }
+html[lang="en"] h3 { padding-bottom: 10px; }
+h4 { font-size: 17px; line-height: 17px; }
+.htab { margin-left: 16px; }
+.selection-note { margin-top: 0.5em; }
+.career-section { clear: both; }
+ol { padding: 5px 10px 0 30px; line-height: 1.3; }
+ol li { padding-bottom: 7px; }
+.presentation-subheading { margin: 4px 0 0 4px; font-size: 15px; line-height: 15px; }
+.link-group { padding-bottom: 7px; font-size: 16px; line-height: 20px; }
+.br-pc { display: block; }
+.br-sp { display: none; }
+.profile-photo { float: left; width: 180px; margin: 0 85px 100px 0; }
 
-.content-area .content {
-  display: none;
-}
+/* Research: the same blue project headings as the rest of the website. */
+.research-content { line-height: 1.65; }
+.research-content > p, .research-project { max-width: 1120px; }
+.research-content p { margin: 0 0 0.75em; overflow-wrap: break-word; }
+.research-intro { margin-bottom: 1.5em; }
+.research-project + .research-project { margin-top: 2.5em; }
+.research-project h2 { line-height: 1.35; }
+.research-content .research-topics-heading { font-size: 19px; line-height: 1.4; padding: 0; margin: 1.4em 0 0.9em; }
+.research-topic { margin: 0 0 1.5em 16px; }
+.research-topic h4 { font-size: 17px; line-height: 1.45; margin-bottom: 0.45em; }
+.research-references { margin: 0.35em 0 1em; padding-left: 1.4em; line-height: 1.45; overflow-wrap: anywhere; }
+.research-references li { margin: 0.2em 0; }
+.research-figure { margin: 1.2em 0 1.5em; }
+.research-figure img { display: block; max-width: 100%; height: auto; }
+.research-figure figcaption { margin-top: 0.5em; font-size: 14px; line-height: 1.45; color: #444; }
 
-/* Display is shared, margin-top differs per media query */
-.content-area .content.show {
-  display: block;
-}
-
-/* ----- Elements Outside Media Queries ----- */
-h6 {
-  padding-bottom: 7px;
-  font-size: 18px;
-  font-weight: 400;
-  border-width: 0 0 1px 0;
-  line-height: 20px;
-  margin-left: 0px;
-  border-color: #e6e6e6;
-}
-
-h4 {
-  padding-bottom: 0;
-  padding-top: 0;
-  font-size: 17px;
-  line-height: 17px;
-}
-
-figure2 {
-  float: center;
-  margin: 0% 0% 100% 0%;
-  width: 100%;
-}
-
-h7 {
-  float: center;
-  font-size: 18px;
-  line-height: 22px;
-  border-color: #e6e6e6;
-}
-
-/* --------------------------------------------------
-   Media Query: PC (Screen width ≥ 479px)
--------------------------------------------------- */
-@media screen and (min-width: 479px) {
-
-  .br-pc {
-    display: block;
-  }
-
-  .br-sp {
-    display: none;
-  }
-
-  .tab-sp {
-    display: none;
-  }
-
-  .htab {
-    margin-left: 16px;
-  }
-
-  ol {
-    padding-right: 10px;
-    padding-left: 30px;
-    padding-top: 5px;
-    padding-bottom: 0;
-    line-height: 1.3;
-  }
-
-  ol li {
-    padding-top: 0;
-    padding-bottom: 7px;
-  }
-
-  figure1 {
-    float: left;
-    margin: 0 85px 100px 0;
-    width: 180px;
-  }
-
-  h1 {
-    height: auto;
-    padding: 0;
-    text-align: left;
-    color: #000;
-    font-size: 30px;
-    font-weight: bold;
-    border-top: 0;
-    line-height: 1.5;
-  }
-
-  h2 {
-    margin: 30px 0 20px 0;
-    padding: 0 0 0 15px;
-    font-size: 26px;
-    font-weight: bold;
-    border-width: 0 0 0 4px;
-    border-style: solid;
-    border-color: #0f5296;
-  }
-
-  article {
-    margin: 30px 100px 50px 0;
-    padding: 0 0 0 30px;
-  }
-
-  h3 {
-    padding-bottom: 7px;
-    font-size: 22px;
-    font-weight: bold;
-    border-width: 0 0 1px 0;
-    border-color: #e6e6e6;
-  }
-
-
-  footer {
-    height: auto;
-    background-image: url("../image/star.jpg");
-    margin: 0;
-    padding: 0 0 0 10px;
-    color: #000;
-    font-size: 15px;
-    border-top: 0;
-    line-height: 1.5;
-  }
-
-  header {
-    height: 130px;
-    background-image: url("../image/star.jpg");
-    margin: 0;
-    padding: 0 0 0 20px;
-    color: #000;
-    font-size: 15px;
-    border-top: 0;
-    line-height: 1.5;
-  }
-
-  h5 {
-    padding-bottom: 7px;
-    font-size: 16px;
-    font-weight: 400;
-    border-width: 0 0 1px 0;
-    line-height: 20px;
-    border-color: #e6e6e6;
-  }
-
-  .bg_foot {
-    background-repeat: no-repeat;
-    background-size: 100% 350%;
-    color: white;
-  }
-
-  /* Margin-top for large screens */
-  .content-area .content.show {
-    margin-top: 50px;
-  }
-
-  /* Horizontal container style for PC */
-  .content {
-    display: flex;
-    align-items: flex-start;
-  }
-
-  .content img {
-    margin-right: 20px;
-    flex-shrink: 0;
-  }
-
-  .content .text {
-    flex: 1;
-    max-width: 600px;
-  }
-}
-
-/* --------------------------------------------------
-   Media Query: Mobile (Screen width ≤ 479px)
--------------------------------------------------- */
+/* Mobile layout, retaining the existing 479px breakpoint. */
 @media screen and (max-width: 479px) {
+  .br-pc { display: none; }
+  .br-sp { display: block; }
+  header { height: 150px; padding: 0 5% 10px; }
+  footer { padding: 0 5%; font-size: 13px; }
+  h1 { font-size: 28px; }
+  article { margin: 30px 0 50px; padding: 0 5%; }
+  h2 { margin: 40px 0 10px; }
+  h3, html[lang="en"] h3 { padding-bottom: 10px; font-size: 18px; }
+  ol { padding: 5px 5px 0 20px; }
+  .profile-photo { float: none; width: auto; margin: 15px 0 24px; text-align: center; }
+  .profile-photo img { max-width: 100%; height: auto; }
+  .research-content { line-height: 1.65; }
+  .research-project h2 { font-size: 23px; }
+  .research-topic { margin-left: 0; }
+  .research-content .research-topics-heading { font-size: 18px; }
+  .research-topic h4 { font-size: 16px; }
+  .research-figure figcaption { font-size: 13px; }
+}
 
-  .br-pc {
-    display: none;
-  }
-
-  .br-sp {
-    display: block;
-  }
-
-  .tab-sp {
-    display: inline;
-  }
-
-  .htab {
-    margin-left: 16px;
-  }
-
-  ol {
-    padding-right: 5px;
-    padding-left: 20px;
-    padding-top: 5px;
-    padding-bottom: 0;
-    line-height: 1.3;
-  }
-
-  ol li {
-    padding-top: 0;
-    padding-bottom: 7px;
-  }
-
-  .special-section {
-    display: flex;
-    align-items: center;
-  }
-
-  .special-section figure {
-    margin: 0;
-    padding: 0;
-  }
-
-  .special-section img {
-    margin-right: 20px;
-  }
-
-  .special-section .text {
-    max-width: 400px;
-  }
-
-  figure1 {
-    float: left;
-    margin: 15% 15% 15% 15%;
-    width: 100%;
-  }
-
-  h1 {
-    height: auto;
-    margin: 0;
-    padding: 0;
-    text-align: left;
-    color: #000;
-    font-size: 28px;
-    font-weight: bold;
-    border-top: 0;
-    line-height: 1.5;
-  }
-
-  h2 {
-    margin: 40px 0 10px 0;
-    padding: 0 0 0 15px;
-    font-size: 26px;
-    font-weight: bold;
-    border-width: 0 0 0 4px;
-    border-style: solid;
-    border-color: #0f5296;
-  }
-
-  article {
-    margin: 30px 0 50px 0;
-    padding: 0 5% 0 5%;
-  }
-
-  h3 {
-    padding-bottom: 10px;
-    font-size: 18px;
-    font-weight: bold;
-    border-width: 0 0 1px 0;
-    border-color: #e6e6e6;
-  }
-
-  h5 {
-    padding-bottom: 7px;
-    font-size: 16px;
-    font-weight: 400;
-    border-width: 0 0 1px 0;
-    line-height: 20px;
-    border-color: #e6e6e6;
-  }
-
-  footer {
-    height: auto;
-    background-image: url("../image/star.jpg");
-    margin: 0;
-    padding: 0 5% 0 5%;
-    color: #000;
-    font-size: 13px;
-    border-top: 0;
-    line-height: 1.5;
-  }
-
-  header {
-    height: 150px;
-    background-image: url("../image/star.jpg");
-    padding: 0 5% 10px 5%;
-    color: #000;
-    font-size: 15px;
-    border-top: 0;
-    line-height: 1.5;
-  }
-
-  .bg_foot {
-    background-repeat: no-repeat;
-    background-size: 100% 350%;
-    margin: 0 15px;
-    color: white;
-  }
-
-  /* Margin-top for mobile */
-  .content-area .content.show {
-    margin-top: 25px;
-  }
+/* Long identifiers and URLs should not force horizontal scrolling. */
+@media screen and (max-width: 479px) {
+  article { overflow-wrap: anywhere; }
+}
+@media screen and (max-width: 359px) {
+  .tab { font-size: 12pt; }
 }

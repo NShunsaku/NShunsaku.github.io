@@ -2,7 +2,7 @@
 
 <!DOCTYPE html>
 
-<html>
+<html lang="ja">
 
 <head>
 
@@ -36,11 +36,9 @@
 
   <title>Shunsaku Nagasawa's Website</title>
 
-  <Link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css">
 
-  <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
-
-  <script type="text/javascript" src="js/script.js"></script>
+<script src="js/script.js" defer></script>
 
 </head>
 
@@ -54,59 +52,33 @@
 
   </h1>
 
-  <h6><p align="right" style="color:white"><a class="noline" href="./en/index.html">English</a> / <a class="noline" href="./index.html">Japanese</a>　</p> </h6>
+  <p class="language-switch"><a class="noline" href="./en/index.html">English</a> / <a class="noline" href="./index.html">Japanese</a>　</p>
 
   </header>
 
 
 
-  <div class="tab-area">
-
-    <div class="tab active">
-
-      Profile
-
-    </div>
-
-    <div class="tab">
-
-      Research
-
-    </div>
-
-    <div class="tab">
-
-      Works
-
-    </div>
-
-    <div class="tab">
-
-      Links
-
-    </div>
-
+  <div class="tab-area" role="tablist" aria-label="サイト内メニュー">
+    <button type="button" class="tab active" id="tab-profile" role="tab" aria-controls="profile" aria-selected="true" tabindex="0">Profile</button>
+    <button type="button" class="tab" id="tab-research" role="tab" aria-controls="research" aria-selected="false" tabindex="-1">Research</button>
+    <button type="button" class="tab" id="tab-works" role="tab" aria-controls="works" aria-selected="false" tabindex="-1">Works</button>
+    <button type="button" class="tab" id="tab-links" role="tab" aria-controls="links" aria-selected="false" tabindex="-1">Links</button>
   </div>
 
-  </div>
+  <main class="content-area">
+    <article class="content show" id="profile" role="tabpanel" aria-labelledby="tab-profile">
 
-  <div class="content-area">
-
-    <article>
-
-    <div class="content show">
-
-      <h2>Profile</h2>
+<h2>Profile</h2>
 
       <section>
 
       <div class="box">
 
-      <figure1><img src="image/profile_picture.jpg" alt="Profile Picture" width="240" height="300"></figure1>
+      <figure class="profile-photo"><img src="image/profile_picture.jpg" alt="Profile Picture" width="240" height="300"></figure>
 
       </div>
 
-<!-- <img src="image/profile_picture.jpg" alt="Profile Picture" width="200" height="230"> -->
+
 
       <h3>長澤 俊作 (Shunsaku Nagasawa)</h3>
 
@@ -114,13 +86,15 @@
 
         自然科学研究機構 国立天文台（NAOJ）<br>
 
+          太陽観測科学プロジェクト<br>
+
         特任助教（国立天文台フェロー）<br>
 
       </p>
 
       <p><br>
 
-        <h4>専門</h4>
+        </p><h4>専門</h4>
 
         高エネルギー宇宙物理学実験（X線/ガンマ線）<br>
 
@@ -128,37 +102,35 @@
 
         FOXSI太陽観測ロケット実験、COSI MeVガンマ線観測衛星
 
-      </p>
+      
 
       <p><br>
 
-        <h4>E-mail:</h4>
+        </p><h4>E-mail:</h4>
 
         shunsaku.nagasawa _at_ nao.ac.jp<br>
 
-      </p>
+      
 
       <p><br>
 
-        <h4>Research Map: </h4>
+        </p><h4>researchmap: </h4>
 
         <a href="https://researchmap.jp/shunsaku_nagasawa" target="_blank"> https://researchmap.jp/shunsaku_nagasawa</a><br>
 
-      </p>
+      
 
       <p><br>
 
-        <h4>Google Scholar: </h4>
+        </p><h4>Google Scholar: </h4>
 
-        <a href="https://scholar.google.com/citations?hl=en&view_op=list_works&gmla=AGd7smGzzJrXP0n8GCTB49_BpPQ-V-sEBpB-GVLv54wVTQWbr_ewIaJkIbNFNwbGBtHOlmZC_11DNdzuJiRayw&user=2Vsd4L0AAAAJ
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=2Vsd4L0AAAAJ" target="_blank"> Google Scholar Profile Page</a><br>
 
-        " target="_blank"> Google Scholar Profile Page</a><br>
-
-      </p>
+      
 
     </section>
 
-      <section style="clear:both;">
+      <section class="career-section">
 
         <h2>Research</h2>
 
@@ -166,7 +138,9 @@
 
           2026年10月 - <br>
 
-          <p class="htab">自然科学研究機構 国立天文台（NAOJ）<br>
+          </p><p class="htab">自然科学研究機構 国立天文台（NAOJ）<br>
+
+          太陽観測科学プロジェクト<br>
 
           特任助教（国立天文台フェロー）<br>
 
@@ -176,7 +150,7 @@
 
           2026年3月 - 2026年9月<br>
 
-          <p class="htab">東京大学 国際高等研究所<br class="br-sp"/> カブリ数物連携宇宙研究機構（Kavli IPMU）<br>
+          </p><p class="htab">東京大学 国際高等研究所<br class="br-sp"/> カブリ数物連携宇宙研究機構（Kavli IPMU）<br>
 
           特任研究員<br>
 
@@ -188,7 +162,7 @@
 
           2026年3月<br>
 
-          <p class="htab">カリフォルニア大学バークレー校 <br class="br-sp"/>Space Sciences Lab<br>
+          </p><p class="htab">カリフォルニア大学バークレー校 <br class="br-sp"/>Space Sciences Laboratory<br>
 
           Visiting Scholar<br>
 
@@ -198,7 +172,7 @@
 
           2024年4月 - 2026年2月<br>
 
-          <p class="htab">カリフォルニア大学バークレー校 <br class="br-sp"/>Space Sciences Lab<br>
+          </p><p class="htab">カリフォルニア大学バークレー校 <br class="br-sp"/>Space Sciences Laboratory<br>
 
           Postdoctoral Scholar<br>
 
@@ -240,7 +214,7 @@
 
         2024年3月 <br>
 
-         <p class="htab">東京大学大学院 理学系研究科物理学専攻<br class="br-sp"/> 博士後期課程 修了<br>
+         </p><p class="htab">東京大学大学院 理学系研究科物理学専攻<br class="br-sp"/> 博士後期課程 修了<br>
 
          博士論文: Developing Innovative Hard X-ray Spectral Imager for Studies of Particle Acceleration in Solar Flares<br>
 
@@ -258,11 +232,27 @@
 
          卒業研究: IceCube-Gen2用新型光検出器「D-Egg」のDark rateの理解 <br></p>
 
-         2015年3月<br></p>
+         2015年3月<br>
 
          <p class="htab">埼玉県立 大宮高等学校普通科 卒業<br></p>
 
-       </p>
+       
+
+      </section>
+
+      <section>
+
+        <h2>Professional Memberships</h2>
+
+        <p class="htab">日本天文学会 <a href="https://www.asj.or.jp/jp/" target="_blank">(HP)</a><br>
+
+          日本物理学会 <a href="https://www.jps.or.jp/" target="_blank">(HP)</a><br>
+
+          太陽研究者連絡会（JSPC） <a href="https://jspc.sakura.ne.jp/" target="_blank">(HP)</a><br>
+
+          高エネルギー宇宙物理連絡会（高宇連、HEAPA） <a href="https://heapa.isas.jaxa.jp/index.html.ja" target="_blank">(HP)</a><br>
+
+          JAXA 宇宙科学研究所 宇宙理学委員会 理学メンバ <a href="https://www.isas.jaxa.jp/home/rigaku/" target="_blank">(HP)</a><br></p>
 
       </section>
 
@@ -274,7 +264,7 @@
 
           2026年7月 - 2028年3月<br>
 
-          <p class="htab">日本学術振興会 科研費 研究活動スタート支援<br>
+          </p><p class="htab">日本学術振興会 科研費 研究活動スタート支援<br>
 
             研究課題名:「世界初の太陽フレアX線集光撮像分光観測と数値計算で迫る粒子加速・プラズマ加熱機構」<br>
 
@@ -322,21 +312,21 @@
 
           国外連携機関長期研修（ミネソタ大学、UCバークレー）: 131.6万円<br>
 
-          <p style="margin-top: 0.5em;">
+          </p><p class="selection-note">
 
           2026年度<br>
 
-          <p class="htab">理化学研究所 基礎科学特別研究員 採択（辞退） <br></p>
+          </p><p class="htab">理化学研究所 基礎科学特別研究員 採択（辞退） <br></p>
 
           <p>
 
           2024年度、2026年度<br>
 
-          <p class="htab">日本学術振興会 特別研究員PD 採択（辞退） <br></p>
+          </p><p class="htab">日本学術振興会 特別研究員PD 採択（辞退） <br></p>
 
-        </p>
+        
 
-        </p>
+        
 
       </section>
 
@@ -348,7 +338,7 @@
 
           2025年8月<br>
 
-          <p class="htab">Poster Presentation Award, 2025年度(夏)日本人研究者交流会, JSPS San Francisco Office<br></p>
+          </p><p class="htab">Poster Presentation Award, 2025年度(夏)日本人研究者交流会, JSPS San Francisco Office<br></p>
 
           2024年3月<br>
 
@@ -384,59 +374,96 @@
 
            <p class="htab">千葉大学<br class="br-sp"/> 卓越した学生に対する授業料全額免除<br></p>
 
-         </p>
+         
 
        </section>
 
-     </div>
+    </article>
 
-   </article>
+    <article class="content research-content" id="research" role="tabpanel" aria-labelledby="tab-research">
 
-
-
-     <article>
-
-       <div class="content">
-
-         Under Construction...
-
-<!-- <h2>FOXSI Sounding Rocket</h2>
-
-         <p> <figure2><img src="image/FOXSI.jpg" alt="Profile Picture" width="1200" height="400"></figure2>  <br> <br></p>
-
-          <h7>
-
-           <p>
-
-           　宇宙における粒子加速に伴う非熱的放射は、超新星残骸や活動銀河核、銀河団など様々なプラズマスケールで観測されている。これらを理解する枠組みとしてこれまではフェルミによる衝撃波統計加速が応用されてきたが、かに星雲のGeVフレアでの短時間の電子加速 (Abdo et al. 2011) など 依然として説明できない観測結果も多く、近年は磁気リコネクションによる直接加速を用いたモデルが強く主張されている。<br>
-
-           　磁気リコネクションとは反平行成分を持つ磁力線がつなぎ変わることで、磁気エネルギーが効率的に熱や粒子の加速エネルギーに変換される。一方、解放される磁気エネルギーの大きさや、加速電子への分配比率など未だ多くが謎のままである。その中で、太陽フレアは多波長で明るく、放射領域を空間的に分解できることから検証場所として最適な観測対象である。特に、磁気リコネクションとそれに伴う粒子加速や加熱・冷却過程を理解する上で、加速された電子による硬X線帯（> 10 keV）での非熱的放射と、加熱されたプラズマによる軟X線帯（< 10 keV）での熱的放射、各々の性質と放射機構を解明する事がその第一歩となる。<br>
-
-           　FOXSI（The Focusing Optics X-ray Solar Imager）は、X線ミラーによる集光系と、軟X線、そして我々が開発を担当する硬X線焦点面検出器を組み合わせることで、フレアの直接撮像観測を実現し、粒子加速機構解明を目指した、日米国際共同太陽観測ロケット実験である。これまで静穏領域を対象に3回の打ち上げに成功し、 2024年には4回目の打ち上げFOXSI-4が打ち上げ予定である。FOXSI-4はNASAによる初の「Flare Campaign」として実施され、
-
-           2週間の間ロケットを即時打ち上げ可能状態で待機させ、太陽をリアルタイムでモニターし太陽フレアの発生と同時にロケットを打ち上げることで、フレアの撮像分光観測実現を目指す。それに伴い、新たな要求性能に応じた硬X線焦点面検出器：CdTe半導体両面ストリップ検出器（CdTe-DSD）の開発を進めている。
-
- -->
-
-
-
-    <br><br><br><br><br><br><br><br><br><br>
-
-    <br><br><br><br><br><br><br><br><br><br>
-
-    <br><br><br><br><br><br><br><br><br><br>
-
-    <br><br><br><br><br><br><br><br><br><br>
-
-  </div>
+<p class="research-intro">様々なスケールの宇宙プラズマ環境における粒子加速を統一的に理解することを目指し、太陽フレアを主な研究対象として、磁気リコネクションによる磁気エネルギー解放機構の解明に取り組んでいる。特に、NASAによる太陽X線観測ロケット実験FOXSIおよびMeVガンマ線観測衛星COSIに携わり、観測装置の開発やデータ取得システムの構築、解析パイプラインの整備、観測データの解析、放射輸送シミュレーションまで、一貫して研究を進めている。</p>
+<section class="research-project">
+  <h2>太陽X線観測ロケット実験 FOXSI（NASA/LCAS）</h2>
+  <p>FOXSI（Focusing Optics X-ray Solar Imager）は、X線集光撮像分光観測を通して太陽フレアにおける粒子加速・プラズマ加熱機構の解明を目指す、日米国際共同の太陽観測ロケット実験である。RHESSI衛星をはじめとする従来の太陽硬X線観測では、すだれコリメータを用いた間接撮像方式が主流であった。FOXSIでは、Wolter-I型斜入射X線ミラーによる集光系と光子計測型の軟X線・硬X線焦点面検出器を組み合わせることで、高感度・高ダイナミックレンジの直接撮像分光観測実現をめざしている。</p>
+  <p>これまで太陽静穏領域や活動領域を対象とした3回の飛翔実験を経て、2024年4月17日には、NASA初の太陽フレア観測ロケット打ち上げキャンペーンとしてFOXSI-4が打ち上げられ、世界初となるMクラス太陽フレア（GOES M1.6）のX線集光撮像分光観測に成功した。さらに、2026年5月14日に打ち上げられた再飛翔実験FOXSI-5では、3つのCクラス太陽フレアを含む活動領域のX線観測データを取得した。</p>
+  <ul class="research-references">
+<li><a href="https://foxsi.umn.edu/" target="_blank">FOXSI Project</a></li>
+<li><a href="https://www.isas.jaxa.jp/feature/forefront/260428.html" target="_blank">JAXA/ISAS：世界初、太陽フレアのX線集光撮像分光観測に成功</a></li>
+</ul>
+  <figure class="research-figure">
+    <img alt="FOXSI-4 instrument, launch and recovery" height="988" src="image/fig_foxsi.jpg" width="2048"/>
+    <!-- <figcaption>FOXSI-4の観測装置構成、2024年4月17日の打ち上げ・回収、および開発を担当したCdTe-DSDとSpaceWireデータ取得システム。Credit: NASA/FOXSI</figcaption> -->
+  </figure>
+  <h3 class="research-topics-heading">主な研究・開発内容</h3>
+  <section class="research-topic">
+    <h4>高空間・高エネルギー分解能CdTe半導体検出器の開発</h4>
+    <p>FOXSI-4/5の7台の望遠鏡のうち、4台に搭載される硬X線焦点面検出器の開発を担当してきた。隣接電極間のギャップを広げることで積極的に電荷共有を引き起こし、その情報を利用して位置分解能を向上させる、新たな電極構造を持つワイドギャップCdTe半導体両面ストリップ検出器（Wide-gap CdTe-DSD）の開発。プロトタイプ検出器によるコンセプト実証、検出器構造の最適化、シンクロトロン放射光を用いた性能評価、エネルギー・位置再構成アルゴリズムの構築に取り組んできた。</p>
+    <ul class="research-references">
+<li><a href="https://arxiv.org/abs/2302.14544" target="_blank">Nagasawa et al., NIM-A, 1050, 168175 (2023)</a></li>
+<li><a href="https://arxiv.org/abs/2502.15899" target="_blank">Nagasawa et al., NIM-A, 1075, 170362 (2025)</a></li>
+</ul>
+  </section>
+  <section class="research-topic">
+    <h4>半導体検出器の物理応答シミュレーション・応答関数の構築</h4>
+    <p>半導体内部における光子相互作用、電荷生成・輸送・拡散・捕獲、電極への誘起信号といった物理過程に基づく検出器応答シミュレーションを開発している。有限要素法による電場・重み付けポテンシャルの計算とモンテカルロシミュレーションを組み合わせ、電荷共有や電荷収集効率を定量的に理解し、観測データ解析に必要な応答関数の構築および次世代半導体検出器の設計最適化を進めてきた。</p>
+    <ul class="research-references">
+<li><a href="https://arxiv.org/abs/2509.00738" target="_blank">Nagasawa et al., Proc. SPIE, 13625 (2025)</a></li>
+</ul>
+  </section>
+  <section class="research-topic">
+    <h4>SpaceWireを用いたデータ取得システムの開発</h4>
+    <p>FOXSI-4/5に搭載される複数のX線検出器を統合的に制御・運用するため、宇宙機用通信規格SpaceWireと物理計測用FPGAボードを用いたデータ取得システムを開発した。検出器の信号読み出し、観測データの時刻管理・転送・保存、搭載機器間の通信、地上からのリアルタイムデータ監視・制御システムの構築から、ロケットへの組み込み試験、打ち上げオペレーションまで携わってきた。また、開発したシステムはSuperHERO大気球実験など、将来のX線観測プロジェクトにも応用されている。</p>
+    <ul class="research-references">
+<li><a href="https://arxiv.org/abs/2601.02788" target="_blank">Nagasawa et al., JATIS, 12, 014004 (2026)</a></li>
+</ul>
+  </section>
+  <section class="research-topic">
+    <h4>太陽フレアのX線撮像分光データ解析・粒子加速過程のモデリング</h4>
+    <p>FOXSIによる太陽フレアの集光撮像分光観測に先駆けて、超小型衛星MinXSS（Miniature X-ray Solar Spectrometer）による太陽軟X線分光観測データの解析に取り組んできた。X線天文学で広く用いられている分光解析ツールXSPECを太陽物理分野に導入し、MinXSSによる軟X線観測とRHESSI衛星による硬X線観測を組み合わせた、1.5–100 keVにわたる広帯域X線スペクトル解析を実現した。その結果、解析対象のM7.6クラス太陽フレアの熱的X線放射が、低温（約3 MK）、高温（約15 MK）、超高温（約30 MK）の複数のプラズマ成分によって構成されることを明らかにした。さらに、Fokker–Planck方程式に基づく加速電子の輸送・放射モデルの構築も進めている。</p>
+    <p>さらに、FOXSI-4/5の観測データ解析パイプラインの構築および空間分解スペクトル解析に取り組んでいる。従来の空間積分スペクトル解析から発展し、フレア内部の各放射領域における熱的・非熱的X線放射の時間発展を調べ、加速電子の輸送過程や磁気エネルギーの粒子加速・プラズマ加熱への分配機構の解明を目指している。</p>
+    <ul class="research-references">
+<li><a href="https://arxiv.org/abs/2205.14369" target="_blank">Nagasawa et al., ApJ, 933, 173 (2022)</a></li>
+</ul>
+  </section>
+</section>
+<section class="research-project">
+  <h2>MeVガンマ線観測衛星 COSI / BTO（NASA/SMEX）</h2>
+  <p>COSI（Compton Spectrometer and Imager）は、2027年に打ち上げ予定のNASA Small Explorer（SMEX）衛星ミッションである。Sub-MeVからMeVガンマ線のエネルギー帯域は、電子・陽電子対消滅による511 keV輝線や元素合成に伴う核ガンマ線、粒子加速に伴う非熱的連続放射など、宇宙の高エネルギー現象を理解する上で重要な情報を含んでいる。一方で、観測技術上の難しさから、X線・GeVガンマ線帯域と比較して観測感度が低く、未開拓の領域となっている（MeV Gap）。COSIでは、両面ストリップ型ゲルマニウム半導体検出器を用いたコンプトン望遠鏡により、0.2–5 MeVのエネルギー帯域で1桁高い感度での、広視野・高エネルギー分解能のガンマ線撮像・分光・偏光観測実現をめざす。</p>
+  <p>COSIには主検出器に加えて、NaI(Tl)シンチレータとSiPMからなる補助検出器BTO（Background and Transient Observer）が2台搭載される。BTOは30 keV–2 MeVの低エネルギー帯域をカバーするとともに、軌道上バックグラウンド放射の測定およびガンマ線バーストなどの突発天体現象の観測を目的として、Student Collaboration Projectとして開発が進められている。</p>
+  <ul class="research-references">
+<li><a href="https://arxiv.org/abs/2308.12362" target="_blank">Tomsick et al., The Compton Spectrometer and Imager (2023)</a></li>
+<li><a href="https://arxiv.org/abs/2407.07155" target="_blank">Gulick et al., Proc. SPIE, 13093 (2024)</a></li>
+<li><a href="https://cosi.ssl.berkeley.edu/" target="_blank">COSI Project</a></li>
+<li><a href="https://cosi.ssl.berkeley.edu/bto/" target="_blank">BTO Project</a></li>
+</ul>
+  <h3 class="research-topics-heading">主な研究・開発内容</h3>
+  <section class="research-topic">
+    <h4>BTO検出器の信号処理・データ取得システムの開発</h4>
+    <p>カリフォルニア大学バークレー校Space Sciences Laboratoryのポスドク研究員として、BTO検出器の信号処理・データ取得システムの開発を担当してきた。SiPMからの信号読み出し・波形増幅・トリガー生成・A/D変換を行うアナログ信号処理ボードと、データ取得・時刻付与・イベント処理・衛星本体との通信を行うデジタル信号処理ボードの設計・開発、ならびにマイクロコントローラ上で動作するフライトソフトウェアの開発を進めてきた。また、放射線源や粒子ビームを用いた検出器の性能評価・較正実験、モンテカルロシミュレーションによる応答関数の構築、解析パイプラインの整備、COSI主検出器とBTOを組み合わせた広帯域ガンマ線スペクトル解析にも取り組んでいる。</p>
+    <p>BTOは学生主導の観測機器開発プロジェクトであり、研究開発に加えて、カリフォルニア大学バークレー校の学部学生に対するハードウェア・ソフトウェア開発およびデータ解析の研究指導にも携わってきた。</p>
+    <ul class="research-references">
+<li><a href="https://arxiv.org/abs/2509.00725" target="_blank">Nagasawa et al., Proc. SPIE, 13625 (2025)</a></li>
+<li><a href="https://arxiv.org/abs/2501.16434" target="_blank">Gulick et al., NIM-B, 561, 165631 (2025)</a></li>
+</ul>
+  </section>
+  <section class="research-topic">
+    <h4>MeVガンマ線核輝線分光による太陽フレアのイオン加速研究（Solar SEO）</h4>
+    <p>COSIは銀河系やガンマ線バーストなどを主な観測対象とする宇宙物理学ミッションであるが、Science Enhancement Option（SEO）の一環として太陽フレア観測も計画されている。COSI Solar SEOチームのメンバーとして、MeVガンマ線分光・硬X線偏光観測による太陽フレア粒子加速機構の研究に取り組んでいる。</p>
+    <p>太陽フレアにおいて加速されたイオンは、太陽大気中の原子核との相互作用を通して、核励起ガンマ線や中性子捕獲ガンマ線を生成する。COSIの高い検出感度とエネルギー分解能を活かし、これまで核ガンマ線の検出が困難であった小・中規模太陽フレアに観測対象を広げるとともに、核ガンマ線の強度・強度比・輝線形状の測定から、加速イオンのエネルギー分布・元素組成・輸送過程の解明を目指している。さらに、硬X線制動放射の偏光測定を通して、加速電子の方向分布に対する観測的制限を与えることを目指している。</p>
+    <p>現在は、モンテカルロシミュレーションに基づく核ガンマ線の検出感度・偏光測定感度の評価、高計数率環境下における検出器応答の理解、太陽フレア観測に最適化したデータ解析手法の構築を進めている。</p>
+    <ul class="research-references">
+<li><a href="https://github.com/cositools/cosi-data-challenges" target="_blank">COSI Data Challenges</a></li>
+<li><a href="https://github.com/cositools/cosipy" target="_blank">cosipy</a></li>
+</ul>
+  </section>
+</section>
 
     </article>
 
+    <article class="content" id="works" role="tabpanel" aria-labelledby="tab-works">
 
 
-     <div class="content">
-
-     <article>
 
        <h2>Publication</h2>
 
@@ -584,7 +611,7 @@
 
        "Formation and evolution of carbonaceous asteroid Ryugu: Direct evidence from returned samples"<br>
 
-       Science, 2022<br>
+       Science, 379(6634), eabn8671, 2023 (first published online in 2022)<br>
 
        DOI: <a href="https://www.science.org/doi/10.1126/science.abn8671" target="_blank">https://doi.org/10.1126/science.abn8671</a><br>
 
@@ -642,7 +669,7 @@
 
         <li>
 
-         A.Tosolini, S.Perez-Piel, J.C. Buitrago-Casas, J.C. Martínez Oliveros, A.Tremsin, K.Ampuku, S.Bongiorno<br>
+         A.Tosolini, S.Perez-Piel, J.C. Buitrago-Casas, J.C. Martínez Oliveros, A.Tremsin, K.Ampuku, S.Bongiorno,<br>
 
          S.Christe, K.Cooper, L.Glesener, N.Godbole et al. (including <u>S.Nagasawa</u>) <br>
 
@@ -662,7 +689,7 @@
 
          "Evaluation of a CMOS sensor for solar flare soft x-ray imaging spectroscopy onboard the sounding rocket experiment FOXSI-4"<br>
 
-         Proc. SPIE 13103, X-Ray, Optical, and Infrared Detectors for Astronomy X, 2024<br>
+         Proc. SPIE 13103, X-Ray, Optical, and Infrared Detectors for Astronomy XI, 2024<br>
 
          DOI: <a href="https://doi.org/10.1117/12.3017009" target="_blank">https://doi.org/10.1117/12.3017009</a>
 
@@ -750,7 +777,7 @@
 
         <h4>International Conferences（as a presenter only）</h4>
 
-        <h4 style="margin-top: 4px;margin-left: 4px;font-size: 15px;line-height: 15px;">Invited Talks</h4>
+        <h4 class="presentation-subheading">Invited Talks</h4>
 
         <ol>
 
@@ -768,9 +795,21 @@
 
           </ol>
 
-          <h4 style="margin-top: 4px;margin-left: 4px;font-size: 15px;line-height: 15px;">Contributed Talks, Posters</h4>
+          <h4 class="presentation-subheading">Contributed Talks, Posters</h4>
 
         <ol>
+
+          <li><u>S.Nagasawa</u>, COSI/BTO team<br>
+
+            "Background &amp; Transient Observer: Joint BTO-GCT Spectral Analysis"<br>
+
+            COSIfest 2026 <a href="https://cosi.ssl.berkeley.edu/" target="_blank">(Link)</a><br>
+
+            University of Maryland, USA<br>
+
+            Oct. 28, 2026, Contributed talk<br>
+
+          </li>
 
             <li><u>S.Nagasawa</u>, D.Khangulyan, T.Takahashi<br>
 
@@ -784,7 +823,7 @@
 
           </li> 
 
-            <li><u>S.Nagasawa</u>, FOXSI-4 and FOXSI-5 team<br>
+            <li><u>S.Nagasawa</u>, L.Glesener, J.C.Buitrago-Casas, FOXSI-4 and FOXSI-5 team<br>
 
             "Direct Focusing X-ray Imaging Spectroscopy of Solar Flares with FOXSI-4 and FOXSI-5"<br>
 
@@ -1030,6 +1069,14 @@
 
         <ol>
 
+          <li><u>長澤俊作</u>, Milo Buitrago-Casas, Pascal Saint-Hilaire, Savannah Perez-Piel, Albert Y. Shih, John Tomsick<br>
+
+            "COSIによるMeVガンマ線分光・硬X線偏光観測で探る太陽フレア粒子加速"<br>
+
+            第4回MeVガンマ線天文学研究会, 大阪大学, 2026年12月10日<br>
+
+          </li>
+
           <li><u>長澤俊作</u>, 渡辺伸, 高橋忠幸, 廣瀬維士, 佐藤慶暉, 菅井春佳, 成影典之, 他FOXSI-4/ FOXSI-5 Team<br>
 
             "日米共同・太陽フレアX線集光撮像分光観測ロケット実験FOXSI-5の打ち上げと初期解析成果"<br>
@@ -1062,7 +1109,7 @@
 
           </li>
 
-          <li><u>長澤俊作</u>, 南喬博, 渡辺伸, 高橋忠幸,Yixian Zhang, Kristopher Cooper, 他FOXSI-4 Team<br>
+          <li><u>長澤俊作</u>, 南喬博, 渡辺伸, 高橋忠幸, Yixian Zhang, Kristopher Cooper, 他FOXSI-4 Team<br>
 
             "日米共同・太陽フレアX線集光撮像分光観測ロケット実験FOXSI-4: 硬X線装置の較正状況と初期解析成果"<br>
 
@@ -1092,7 +1139,7 @@
 
             "太陽フレア粒子加速研究のための革新的硬X線撮像分光検出器の開発"<br>
 
-            第23回高宇連研究会 (高宇連博士論文発表会・研究会), 京都大学+オンライン開催, 2023年3月<br>
+            第23回高宇連研究会 (高宇連博士論文発表会・研究会), 京都大学+オンライン開催, 2024年3月<br>
 
           </li>
 
@@ -1215,6 +1262,22 @@
        <h4>Other Seminars</h4>
 
         <ol>
+
+          <li><u>長澤俊作</u><br>
+
+            "MeVガンマ線観測衛星COSI搭載Background and Transient Observerの開発: NASA/SMEXミッションにおけるStudent Collaboration Project"<br>
+
+            SXTセミナー, 国立天文台, 2026年11月25日<br>
+
+          </li>
+
+          <li><u>長澤俊作</u><br>
+
+            "MeVガンマ線観測衛星COSI 搭載 Background and Transient Observer"<br>
+
+            COSIデータ解析ワークショップ, 2026年7月22日<br>
+
+          </li>
 
             <li><u>S.Nagasawa</u><br>
 
@@ -1372,6 +1435,8 @@
 
 
 
+      </section>
+
       <h2>Academic Activities</h2>
 
       <section>
@@ -1407,6 +1472,8 @@
      </ol>
 
 
+
+      </section>
 
       <h2>Outreach</h2>
 
@@ -1460,7 +1527,7 @@
 
        <li>"観測ロケットで迫る! 激しい宇宙の姿"<br>
 
-         令和3年「宇宙の日」記念 全国小・中学生作文絵画コンテスト 受賞記念公演, 手作り科学館 Exedra, 2022年2月13日
+         令和3年「宇宙の日」記念 全国小・中学生作文絵画コンテスト 受賞記念講演, 手作り科学館 Exedra, 2022年2月13日
 
        </li>
 
@@ -1474,85 +1541,27 @@
 
     </section>
 
-  </div>
+    </article>
 
+    <article class="content" id="links" role="tabpanel" aria-labelledby="tab-links">
 
+<h2>国立天文台</h2>
 
-  <article>
+    <div class="link-group">
+<p>
 
-    <div class="content">
+        国立天文台（NAOJ） <a href="https://www.nao.ac.jp/" target="_blank">(Link)</a><br><br>
 
-    <h2>The University of Tokyo</h2>
-
-    <h5>
-
-      <p>
-
-        The University of Tokyo <a href="https://www.u-tokyo.ac.jp/ja/index.html" target="_blank">(Link)</a><br><br>
-
-        Graduate School of Science, The University of Tokyo <a href="https://www.phys.s.u-tokyo.ac.jp" target="_blank">(Link)</a><br><br>
-
-        Kavli Institute for the Physics and Mathematics of the Universe <a href="https://www.ipmu.jp/ja" target="_blank">(Link)</a><br><br>
-
-        Kavli IPMU Takahashi-Lab <a href="https://member.ipmu.jp/takahashi_lab_UT/" target="_blank">(Link)</a><br><br>
-
-        WISE Program, FoPM <a href="https://www.s.u-tokyo.ac.jp/ja/FoPM/" target="_blank">(Link)</a><br><br>
-
-        JSR-UTokyo Collaboration Hub, CURIE <a href="https://curie.phys.s.u-tokyo.ac.jp" target="_blank">(Link)</a><br><br>
+        太陽観測科学プロジェクト <a href="https://www.nao.ac.jp/research/project/sso.html" target="_blank">(Link)</a><br><br>
 
       </p>
 
-    </h5>
-
-    <h2>Chiba University</h2>
-
-    <h5>
-
-      <p>
-
-        Department of Physics, Faculty of Science, Chiba University <a href="http://physics.s.chiba-u.ac.jp" target="_blank">(Link)</a><br><br>
-
-        Neutrino Astronomy Laboratory,International Center for Hadron Astrophysics, Chiba University <a href="http://www.icehap.chiba-u.jp/education/laboratory/yoshidalab.html" target="_blank">(Link)</a><br><br>
-
-      </p>
-
-    </h5>
-
-    <h2>FOXSI / PhoENiX Project</h2>
-
-    <h5>
-
-      <p>
-
-        FOXSI Sounding Rocket Project. The University of Minnesota HP <a href="http://foxsi.umn.edu" target="_blank">(Link)</a><br><br>
-
-        PhoENiX Project HP <a href="https://phoenix-project.science" target="_blank">(Link)</a><br><br>
-
-      </p>
-
-    </h5>
-
-  <br><br><br><br><br><br><br><br><br><br>
-
-  </div>
-
-  </article>
-
-
-
-
-
-
-
-  <article>
-
-    <div class="content">
+    </div>
 
     <h2>東京大学</h2>
 
-    <h5>  
-
-      <p>
+    <div class="link-group">
+<p>
 
         東京大学 <a href="https://www.u-tokyo.ac.jp/ja/index.html" target="_blank">(Link)</a><br><br>
 
@@ -1568,13 +1577,12 @@
 
       </p>
 
-    </h5>
+    </div>
 
     <h2>千葉大学</h2>
 
-    <h5>
-
-      <p>
+    <div class="link-group">
+<p>
 
         千葉大学 理学部物理学科/大学院融合理工学府物理学コース <a href="http://physics.s.chiba-u.ac.jp" target="_blank">(Link)</a><br><br>
 
@@ -1582,13 +1590,12 @@
 
       </p>
 
-    </h5>
+    </div>
 
     <h2>FOXSI / PhoENiX 実験</h2>
 
-    <h5>
-
-      <p>
+    <div class="link-group">
+<p>
 
         FOXSI Sounding Rocket Project ミネソタ大学 HP <a href="http://foxsi.umn.edu" target="_blank">(Link)</a><br><br>
 
@@ -1596,23 +1603,34 @@
 
       </p>
 
-    </h5>
+    </div>
 
-  <br><br><br><br><br><br><br><br><br><br>
+    <h2>COSI プロジェクト</h2>
 
-  </div>
+    <div class="link-group">
+<p>
 
-  </article>
+        COSI MeVガンマ線観測衛星 公式サイト <a href="https://cosi.ssl.berkeley.edu/" target="_blank">(Link)</a><br><br>
 
-  </div>
+        COSI Data Challenges <a href="https://github.com/cositools/cosi-data-challenges" target="_blank">(Link)</a><br><br>
 
-<!-- </div> -->
+        cosipy ドキュメント <a href="https://cositools-cosipy.readthedocs.io/en/latest/" target="_blank">(Link)</a><br><br>
 
+        cosipy GitHub <a href="https://github.com/cositools/cosipy" target="_blank">(Link)</a><br><br>
 
+      </p>
+
+    </div>
+
+  
+
+    </article>
+
+  </main>
 
   <footer class="bg">
 
-    <p><br>   Copyright ©︎ 2026 Shunsaku Nagasawa<br class="br-sp"/> All Rights Reserved.　　　Last updated: Oct. 6, 2026<br></p>
+    <p><br>   Copyright ©︎ 2026 Shunsaku Nagasawa<br class="br-sp"/> All Rights Reserved.　　　Last updated: Dec. 11, 2026<br></p>
 
   </footer>
 
