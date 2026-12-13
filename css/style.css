@@ -56,11 +56,16 @@ ol li { padding-bottom: 7px; }
 
 /* Research: the same blue project headings as the rest of the website. */
 .research-content { line-height: 1.65; }
-.research-content > p, .research-project { max-width: 1120px; }
+.research-content > p, .research-intro, .research-project { max-width: 1120px; }
 .research-content p { margin: 0 0 0.75em; overflow-wrap: break-word; }
 .research-intro { margin-bottom: 1.5em; }
-.research-project + .research-project { margin-top: 2.5em; }
-.research-project h2 { line-height: 1.35; }
+.research-intro + .research-project,
+.research-project + .research-project {
+  border-top: 1px solid #c8cdd3;
+  margin-top: 2.5em;
+  padding-top: 0.5em;
+}
+.research-intro h2, .research-project h2 { line-height: 1.35; }
 .research-content .research-topics-heading { font-size: 19px; line-height: 1.4; padding: 0; margin: 1.4em 0 0.9em; }
 .research-topic { margin: 0 0 1.5em 16px; }
 .research-topic h4 { font-size: 17px; line-height: 1.45; margin-bottom: 0.45em; }
@@ -84,7 +89,7 @@ ol li { padding-bottom: 7px; }
   .profile-photo { float: none; width: auto; margin: 15px 0 24px; text-align: center; }
   .profile-photo img { max-width: 100%; height: auto; }
   .research-content { line-height: 1.65; }
-  .research-project h2 { font-size: 23px; }
+  .research-intro h2, .research-project h2 { font-size: 23px; }
   .research-topic { margin-left: 0; }
   .research-content .research-topics-heading { font-size: 18px; }
   .research-topic h4 { font-size: 16px; }
